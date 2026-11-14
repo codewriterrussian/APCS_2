@@ -1,0 +1,24 @@
+
+{
+  "record_date": "2026-11-13",
+  "goal": {
+    "exam": "APCS",
+    "target_level": "中級",
+    "target_year_month": "2027-01",
+    "exact_exam_date": null
+  },
+  "teaching_sessions": [
+    {
+      "date": "2026-11-13",
+      "platform": "本機",
+      "planned_questions": "APCS_中級_學生程度診斷_50題_Student.ipynb",
+      "completed_questions": "Q18 - Q27",
+      "pending_questions": "",
+      "student_issue": "對於 dict, tuple 不太熟悉",
+      "teaching_note": "看學生對於中級題目的理解",
+      "homework": "Q28, Q29, Q30",
+      "homework_status": "pending",
+      "next_class": "檢查 q182 作業，接著講解 b965"
+    }
+  ]
+}
