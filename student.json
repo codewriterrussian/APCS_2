@@ -19,6 +19,18 @@
       "homework": "Q28, Q29, Q30",
       "homework_status": "pending",
       "next_class": "檢查 q182 作業，接著講解 b965"
+    },
+    {
+      "date": "2026-11-20",
+      "platform": "本機",
+      "planned_questions": ",
+      "completed_questions": "Q18 - Q27",
+      "pending_questions": "",
+      "student_issue": "對於 dict, tuple 不太熟悉",
+      "teaching_note": "看學生對於中級題目的理解",
+      "homework": "Q28, Q29, Q30",
+      "homework_status": "pending",
+      "next_class": "檢查 q182 作業，接著講解 b965"
     }
   ]
 }
