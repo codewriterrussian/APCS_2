@@ -23,14 +23,14 @@
     {
       "date": "2026-11-20",
       "platform": "本機",
-      "planned_questions": ",
-      "completed_questions": "Q18 - Q27",
+      "planned_questions": "APCS_中級_學生程度診斷_50題_Student.ipynb + Dict_Tuple_Review_40_Student_AutoCheck",
+      "completed_questions": "b964, APCS_中級 Q28",
       "pending_questions": "",
-      "student_issue": "對於 dict, tuple 不太熟悉",
-      "teaching_note": "看學生對於中級題目的理解",
-      "homework": "Q28, Q29, Q30",
+      "student_issue": "學生整體學習狀況尚可，暫無明顯學習困難，仍需透過後續練習確認觀念掌握程度。",
+      "teaching_note": "本次以 APCS 中級題目及 Dict、Tuple 複習為主，學生能跟上課堂進度，整體表現尚可。",
+      "homework": "Q36, Q21-25",
       "homework_status": "pending",
-      "next_class": "檢查 q182 作業，接著講解 b965"
+      "next_class": "檢討 Q36、Q21-25，持續加強 APCS 中級題型與 Dict、Tuple 應用。"
     }
   ]
 }
