@@ -31,6 +31,18 @@
       "homework": "Q36, Q21-25",
       "homework_status": "pending",
       "next_class": "檢討 Q36、Q21-25，持續加強 APCS 中級題型與 Dict、Tuple 應用。"
-    }
+    },
+    {
+    "date": "2026-11-27",
+    "platform": "本機",
+    "planned_questions": "Dict_Tuple_Review_40_Student_AutoCheck, a015",
+    "completed_questions": "Dict_Tuple_Review_40_Student_AutoCheck",
+    "pending_questions": "a015",
+    "student_issue": "對字典（dict）與元組（tuple）的理解及操作能力逐漸改善，仍需透過題目練習鞏固相關概念。",
+    "teaching_note": "本次完成字典與元組的40題複習練習。學生對相關資料結構的掌握程度逐步提升，後續可加強資料結構與迴圈的整合應用。",
+    "homework": "a015",
+    "homework_status": "pending",
+    "next_class": "檢討a015矩陣轉置，並加強二維串列、索引操作及巢狀迴圈的應用。"
+  }
   ]
 }
