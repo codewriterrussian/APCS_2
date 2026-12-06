@@ -43,6 +43,18 @@
     "homework": "a015",
     "homework_status": "pending",
     "next_class": "檢討a015矩陣轉置，並加強二維串列、索引操作及巢狀迴圈的應用。"
-  }
+  },
+  {
+  "date": "2026-12-04",
+  "platform": "本機",
+  "planned_questions": "APCS_Basic_Advanced_Offline_Student（Q01～Q10）, c295",
+  "completed_questions": "APCS_Basic_Advanced_Offline_Student Q01～Q07，共完成7題，完成進度70%。",
+  "pending_questions": "Q08 倉庫進出貨模擬、Q09 矩陣列與行統計、Q10 踩地雷鄰格統計。",
+  "student_issue": "學生整體練習進度良好，但在Q04最長連續遞增區間及Q07固定長度區間最大和遇到較多困難，需加強連續區間判斷、陣列索引、最佳解更新及滑動視窗（Sliding Window）的運用。",
+  "teaching_note": "本次課程使用APCS初級進階離線Jupyter Notebook進行練習，涵蓋條件判斷、格式化輸出、while迴圈、一維陣列、索引操作及區間最佳化。學生共完成前7題，後續應加強陣列與迴圈的綜合應用，以及將題目敘述轉換為程式邏輯的能力。",
+  "homework": "完成Q08倉庫進出貨模擬、Q09矩陣列與行統計、Q10踩地雷鄰格統計，並使用Notebook內建的Check功能確認測資全部通過。",
+  "homework_status": "pending",
+  "next_class": "檢查Q08～Q10作業完成情況，複習Q04與Q07的解題邏輯，進一步加強二維陣列、巢狀迴圈、索引邊界判斷及區間最佳化，並安排APCS相關題目練習。"
+}
   ]
 }
